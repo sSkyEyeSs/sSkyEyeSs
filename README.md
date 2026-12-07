@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f2942,100:00f5d4&height=210&section=header&text=sSkyEyeSs&fontSize=64&fontColor=00f5d4&animation=fadeIn&fontAlignY=36&desc=Nontawat%20Nawiang%20(Fah)%20%E2%80%A2%20IT%20%26%20Web%20Developer&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f2942,100:00f5d4&height=200&section=header&text=sSkyEyeSs&fontSize=64&fontColor=00f5d4&fontAlignY=38&desc=Nontawat%20Nawiang%20(Fah)%20-%20IT%20%7C%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F5D4&center=true&vCenter=true&width=640&lines=Hello+World!+I'm+Fah+(Nontawat+Nawiang)+%F0%9F%91%BE;Information+Technology+Student+%7C+Web+Development;PHP+%E2%80%A2+HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript+%E2%80%A2+Python;Always+Learning+%26+Building+Cool+Stuff+%E2%9A%A1" alt="Typing SVG" />
@@ -51,20 +51,14 @@ status: "Learning & Building Web Projects 🚀"
 ### 📊 GitHub Analytics | สถิติการเขียนโค้ด
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sSkyEyeSs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sSkyEyeSs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" height="175" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=sSkyEyeSs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&icon_color=00F5D4&text_color=C9D1D9" height="175" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sSkyEyeSs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9" height="175" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=sSkyEyeSs&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sSkyEyeSs&theme=tokyo-night&bg_color=0D1117&color=00F5D4&line=00F5D4&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
 
 ---
