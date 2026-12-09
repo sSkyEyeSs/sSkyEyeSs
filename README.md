@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f2942,100:00f5d4&height=200&section=header&text=sSkyEyeSs&fontSize=64&fontColor=00f5d4&fontAlignY=38&desc=Nontawat%20Nawiang%20(Fah)%20-%20IT%20%7C%20Web%20Developer&descAlignY=60&descSize=18" width="100%" />
+    <img src="./header-banner.svg" width="100%" alt="sSkyEyeSs" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F5D4&center=true&vCenter=true&width=640&lines=Hello+World!+I'm+Fah+(Nontawat+Nawiang)+%F0%9F%91%BE;Information+Technology+Student+%7C+Web+Development;PHP+%E2%80%A2+HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript+%E2%80%A2+Python;Always+Learning+%26+Building+Cool+Stuff+%E2%9A%A1" alt="Typing SVG" />
