@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="sSkyEyeSs - Nontawat Nawiang (Fah) - IT | Web Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="45%" stop-color="#132636" />
+      <stop offset="100%" stop-color="#0F4C5C" />
+    </linearGradient>
+
+    <radialGradient id="textVignette" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#0D1117" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="pixelGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#8B949E" stroke-width="0.75" stroke-opacity="0.20" />
+    </pattern>
+
+    <clipPath id="waveClip">
+      <path d="M 0,0 L 1000,0 L 1000,196 C 820,218 650,168 480,188 C 300,208 140,174 0,192 Z" />
+    </clipPath>
+
+    <filter id="cyanGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes pulseA {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.92; }
+    }
+    @keyframes pulseB {
+      0%, 100% { opacity: 0.10; }
+      40% { opacity: 0.85; }
+      75% { opacity: 0.25; }
+    }
+    @keyframes pulseC {
+      0%, 100% { opacity: 0.82; }
+      50% { opacity: 0.10; }
+    }
+    @keyframes driftRight {
+      0% { transform: translateX(-20px); opacity: 0; }
+      10% { opacity: 0.88; }
+      90% { opacity: 0.88; }
+      100% { transform: translateX(1010px); opacity: 0; }
+    }
+    @keyframes driftLeft {
+      0% { transform: translateX(1010px); opacity: 0; }
+      10% { opacity: 0.82; }
+      90% { opacity: 0.82; }
+      100% { transform: translateX(-20px); opacity: 0; }
+    }
+    @keyframes rainDown {
+      0% { transform: translateY(-16px); opacity: 0; }
+      15% { opacity: 0.78; }
+      85% { opacity: 0.78; }
+      100% { transform: translateY(205px); opacity: 0; }
+    }
+    @keyframes waveShift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-18px); }
+    }
+    .pa { animation: pulseA 3.4s ease-in-out infinite; }
+    .pb { animation: pulseB 4.1s ease-in-out infinite; }
+    .pc { animation: pulseC 3.7s ease-in-out infinite; }
+    .dr { animation: driftRight 11s linear infinite; }
+    .dl { animation: driftLeft 13s linear infinite; }
+    .rd { animation: rainDown 8s linear infinite; }
+    .wf { animation: waveShift 7s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#waveClip)">
+    <!-- Base Gradient matching Image 2 -->
+    <rect x="0" y="0" width="1000" height="220" fill="url(#bgGrad)" />
+
+    <!-- Pixel Grid matching Image 1 -->
+    <rect x="0" y="0" width="1000" height="220" fill="url(#pixelGrid)" />
+
+    <!-- Twinkling Pixel Clusters (Left, Top, Right, Bottom edges) -->
+    <g>
+      <!-- Top-left 2x2 cluster like Image 1 -->
+      <rect x="17" y="17" width="14" height="14" rx="2" fill="#3FB950" class="pa" style="animation-delay:-0.4s" />
+      <rect x="33" y="17" width="14" height="14" rx="2" fill="#2EA043" class="pb" style="animation-delay:-1.2s" />
+      <rect x="17" y="33" width="14" height="14" rx="2" fill="#58A6FF" class="pc" style="animation-delay:-2.1s" />
+      <rect x="33" y="33" width="14" height="14" rx="2" fill="#00F5D4" class="pa" style="animation-delay:-1.7s" />
+
+      <!-- Top-right 2x2 cluster like Image 1 -->
+      <rect x="945" y="17" width="14" height="14" rx="2" fill="#D29922" class="pb" style="animation-delay:-0.8s" />
+      <rect x="961" y="17" width="14" height="14" rx="2" fill="#F778BA" class="pa" style="animation-delay:-2.3s" />
+      <rect x="945" y="33" width="14" height="14" rx="2" fill="#2EA043" class="pc" style="animation-delay:-1.1s" />
+      <rect x="961" y="33" width="14" height="14" rx="2" fill="#58A6FF" class="pb" style="animation-delay:-3.0s" />
+
+      <!-- Scattered twinkling pixels across left arc -->
+      <rect x="97" y="65" width="14" height="14" rx="2" fill="#A371F7" class="pa" style="animation-delay:-0.6s" />
+      <rect x="113" y="49" width="14" height="14" rx="2" fill="#D29922" class="pb" style="animation-delay:-1.9s" />
+      <rect x="113" y="81" width="14" height="14" rx="2" fill="#3FB950" class="pc" style="animation-delay:-0.2s" />
+      <rect x="129" y="49" width="14" height="14" rx="2" fill="#58A6FF" class="pa" style="animation-delay:-2.5s" />
+      <rect x="145" y="49" width="14" height="14" rx="2" fill="#58A6FF" class="pb" style="animation-delay:-1.4s" />
+      <rect x="161" y="33" width="14" height="14" rx="2" fill="#3FB950" class="pc" style="animation-delay:-2.9s" />
+      <rect x="161" y="97" width="14" height="14" rx="2" fill="#2EA043" class="pa" style="animation-delay:-0.9s" />
+      <rect x="177" y="33" width="14" height="14" rx="2" fill="#A371F7" class="pb" style="animation-delay:-2.0s" />
+      <rect x="193" y="33" width="14" height="14" rx="2" fill="#3FB950" class="pc" style="animation-delay:-1.3s" />
+      <rect x="209" y="49" width="14" height="14" rx="2" fill="#58A6FF" class="pa" style="animation-delay:-3.1s" />
+      <rect x="225" y="49" width="14" height="14" rx="2" fill="#A371F7" class="pb" style="animation-delay:-0.5s" />
+      <rect x="225" y="113" width="14" height="14" rx="2" fill="#00F5D4" class="pc" style="animation-delay:-2.4s" />
+      <rect x="241" y="49" width="14" height="14" rx="2" fill="#58A6FF" class="pa" style="animation-delay:-1.6s" />
+      <rect x="257" y="65" width="14" height="14" rx="2" fill="#2EA043" class="pb" style="animation-delay:-2.8s" />
+      <rect x="273" y="65" width="14" height="14" rx="2" fill="#3FB950" class="pc" style="animation-delay:-0.7s" />
+      <rect x="289" y="81" width="14" height="14" rx="2" fill="#A371F7" class="pa" style="animation-delay:-1.8s" />
+      <rect x="65" y="129" width="14" height="14" rx="2" fill="#00F5D4" class="pb" style="animation-delay:-2.2s" />
+      <rect x="129" y="145" width="14" height="14" rx="2" fill="#F778BA" class="pc" style="animation-delay:-0.3s" />
+      <rect x="193" y="145" width="14" height="14" rx="2" fill="#58A6FF" class="pa" style="animation-delay:-1.5s" />
+
+      <!-- Scattered twinkling pixels across right side -->
+      <rect x="705" y="49" width="14" height="14" rx="2" fill="#00F5D4" class="pb" style="animation-delay:-1.0s" />
+      <rect x="737" y="33" width="14" height="14" rx="2" fill="#A371F7" class="pc" style="animation-delay:-2.7s" />
+      <rect x="753" y="65" width="14" height="14" rx="2" fill="#58A6FF" class="pa" style="animation-delay:-0.5s" />
+      <rect x="769" y="49" width="14" height="14" rx="2" fill="#3FB950" class="pb" style="animation-delay:-1.9s" />
+      <rect x="785" y="81" width="14" height="14" rx="2" fill="#F778BA" class="pc" style="animation-delay:-3.2s" />
+      <rect x="801" y="33" width="14" height="14" rx="2" fill="#58A6FF" class="pa" style="animation-delay:-1.2s" />
+      <rect x="817" y="97" width="14" height="14" rx="2" fill="#00F5D4" class="pb" style="animation-delay:-2.4s" />
+      <rect x="833" y="49" width="14" height="14" rx="2" fill="#D29922" class="pc" style="animation-delay:-0.8s" />
+      <rect x="849" y="65" width="14" height="14" rx="2" fill="#A371F7" class="pa" style="animation-delay:-2.1s" />
+      <rect x="865" y="129" width="14" height="14" rx="2" fill="#3FB950" class="pb" style="animation-delay:-1.5s" />
+      <rect x="881" y="49" width="14" height="14" rx="2" fill="#58A6FF" class="pc" style="animation-delay:-0.4s" />
+      <rect x="897" y="113" width="14" height="14" rx="2" fill="#F778BA" class="pa" style="animation-delay:-2.6s" />
+      <rect x="913" y="81" width="14" height="14" rx="2" fill="#00F5D4" class="pb" style="animation-delay:-1.7s" />
+      <rect x="929" y="145" width="14" height="14" rx="2" fill="#2EA043" class="pc" style="animation-delay:-0.9s" />
+
+      <!-- Subtle top/bottom center accents -->
+      <rect x="401" y="17" width="14" height="14" rx="2" fill="#D29922" class="pa" style="animation-delay:-1.3s" />
+      <rect x="465" y="17" width="14" height="14" rx="2" fill="#00F5D4" class="pb" style="animation-delay:-2.5s" />
+      <rect x="545" y="17" width="14" height="14" rx="2" fill="#A371F7" class="pc" style="animation-delay:-0.6s" />
+      <rect x="417" y="161" width="14" height="14" rx="2" fill="#3FB950" class="pa" style="animation-delay:-2.0s" />
+      <rect x="577" y="161" width="14" height="14" rx="2" fill="#58A6FF" class="pb" style="animation-delay:-1.1s" />
+    </g>
+
+    <!-- Gliding Horizontal & Falling Pixel Blocks -->
+    <g>
+      <rect x="0" y="33" width="14" height="14" rx="2" fill="#00F5D4" class="dr" style="animation-duration:10s;animation-delay:-2s" />
+      <rect x="0" y="65" width="14" height="14" rx="2" fill="#58A6FF" class="dr" style="animation-duration:13s;animation-delay:-7s" />
+      <rect x="0" y="145" width="14" height="14" rx="2" fill="#3FB950" class="dr" style="animation-duration:11.5s;animation-delay:-4.5s" />
+      <rect x="0" y="49" width="14" height="14" rx="2" fill="#A371F7" class="dl" style="animation-duration:12.5s;animation-delay:-3s" />
+      <rect x="0" y="129" width="14" height="14" rx="2" fill="#F778BA" class="dl" style="animation-duration:14s;animation-delay:-9s" />
+
+      <rect x="81" y="0" width="14" height="14" rx="2" fill="#58A6FF" class="rd" style="animation-duration:7.5s;animation-delay:-1.5s" />
+      <rect x="177" y="0" width="14" height="14" rx="2" fill="#00F5D4" class="rd" style="animation-duration:9s;animation-delay:-5s" />
+      <rect x="289" y="0" width="14" height="14" rx="2" fill="#3FB950" class="rd" style="animation-duration:8.2s;animation-delay:-3.2s" />
+      <rect x="721" y="0" width="14" height="14" rx="2" fill="#A371F7" class="rd" style="animation-duration:7.8s;animation-delay:-4.1s" />
+      <rect x="833" y="0" width="14" height="14" rx="2" fill="#D29922" class="rd" style="animation-duration:9.5s;animation-delay:-2.2s" />
+      <rect x="913" y="0" width="14" height="14" rx="2" fill="#00F5D4" class="rd" style="animation-duration:8.5s;animation-delay:-6.4s" />
+    </g>
+
+    <!-- Translucent Secondary Wave at Bottom -->
+    <path class="wf" d="M -20,175 C 160,152 340,206 540,180 C 740,154 880,196 1030,172 L 1030,225 L -20,225 Z" fill="#00F5D4" fill-opacity="0.16" />
+
+    <!-- Multi-Color Spectrum Top Bar (like Image 1) -->
+    <g>
+      <rect x="0" y="0" width="167" height="4" fill="#1F6FEB" />
+      <rect x="167" y="0" width="167" height="4" fill="#2EA043" />
+      <rect x="334" y="0" width="166" height="4" fill="#00F5D4" />
+      <rect x="500" y="0" width="167" height="4" fill="#A371F7" />
+      <rect x="667" y="0" width="167" height="4" fill="#F778BA" />
+      <rect x="834" y="0" width="166" height="4" fill="#3FB950" />
+    </g>
+
+    <!-- Subtle Dark Vignette Behind Text -->
+    <rect x="0" y="0" width="1000" height="220" fill="url(#textVignette)" />
+
+    <!-- Original Image 2 Text -->
+    <text x="500" y="102" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#00F5D4" filter="url(#cyanGlow)" letter-spacing="1">sSkyEyeSs</text>
+    <text x="500" y="138" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#5EFCE8" letter-spacing="0.4">Nontawat Nawiang (Fah) - IT | Web Developer</text>
+  </g>
+</svg>
